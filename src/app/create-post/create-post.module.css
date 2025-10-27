@@ -1,0 +1,12 @@
+.header{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.formContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+    margin: 20px auto;
+}

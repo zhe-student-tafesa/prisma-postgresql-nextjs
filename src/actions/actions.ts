@@ -1,0 +1,17 @@
+"use server";
+
+import db from "@/db/db";
+
+export async function createPost(formData: FormData) {
+  const title = formData.get("title") as string;
+  const content = formData.get("content") as string;
+  const authorId = parseInt(formData.get("authorId") as string);
+  // add to DB
+  await db.post.create({
+    data: {
+      title: title,
+      content: content,
+      authorId: authorId,
+    },
+  });
+}
